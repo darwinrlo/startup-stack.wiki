@@ -1,1 +1,1 @@
-Development tools for pre-PMF startups.
+I want to develop LLVM for apps. We'll need to design DSLs.
